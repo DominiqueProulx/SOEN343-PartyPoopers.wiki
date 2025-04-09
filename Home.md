@@ -1,10 +1,10 @@
 Welcome to the SOEN343-PartyPoopers wiki!
 
-This wiki is used to present the different diagrams and their evolutions throught the project
+This wiki is used to present the different diagrams and their evolution throught the project
 
 ### Menu Title
 * [Home](Home)
-* [Getting Started](Getting-Started)
+* [Domain Model and Class Diagrams](ClassDiagrams)
 * [Installation](Installation)
 * [API Reference](API-Reference)
   * [Module 1](Module-1)
