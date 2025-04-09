@@ -2,7 +2,7 @@ Welcome to the SOEN343-PartyPoopers wiki!
 
 This wiki is used to present the different diagrams and their evolution throught the project
 
-### Menu Title
+### Project's Diagrams
 * [Home](Home)
 * [Domain Model and Class Diagrams](Domain-Model-&-Class-Diagrams)
 * [Context Diagram](Context-Diagram)
