@@ -28,6 +28,10 @@
 #### Phase 2
 ![image](https://github.com/user-attachments/assets/fd5ea2e2-da32-4cb9-b6a9-99ae06fb6609)
 
+#### Phase 3 Chain of command 
+![image](https://github.com/user-attachments/assets/dab61a39-10d7-4a62-9ffd-583c1827cc09)
+
+
 ### 2.4. Saved Interests List
 #### Phase 2
 ![image](https://github.com/user-attachments/assets/2f81f198-0b7e-4195-8a3f-647f1194e41f)
