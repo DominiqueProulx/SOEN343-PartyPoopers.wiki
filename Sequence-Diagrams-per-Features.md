@@ -31,10 +31,17 @@
 ### 2.4. Saved Interests List
 #### Phase 2
 ![image](https://github.com/user-attachments/assets/2f81f198-0b7e-4195-8a3f-647f1194e41f)
+#### Phase 4 after Proxy
+![bP71JiCm38RlUGghf-t02qnesZGaBY1nOEV8QxmHAKsgn6NixN6pXOq8KEcXKkplZt__MIN6o4Fd55jsj81jRv09jeaYl4JQKoJVKeAZvJSfX8-JKg2mvH2XMJEJDqGDO0Ay79JgCR9jRO-UeT6BPxHURuBd69oZg7N6Ewcs71tK-3XQRv3HXOFE4o-AFa__YyxO89KM-KVmzU7n3B4v](https://github.com/user-attachments/assets/aff86015-a397-4a56-9160-cf96856b5c5b)
+
 
 ### 2.5. Organizer Privileges
 #### Phase 2
 ![image](https://github.com/user-attachments/assets/b367c2e5-85d7-4387-a337-b6a785903258)
+### Phase 3 
+After the factory method was applied
+![427752119-c4d9b431-8f2d-465d-a166-727ecc646502](https://github.com/user-attachments/assets/35485605-c134-4771-941c-b1d325bb9f31)
+
 
 ## 3. Networking and Engagement (MAIN FOCUS)
 ### 3.1.2. Pre-Event Engagement -  Event Chatroom
@@ -44,6 +51,14 @@
 ### . Pre-Event Engagement   - 3.1.5. Event Browsing and Filtering
 #### Phase 2
 ![image](https://github.com/user-attachments/assets/af9aa96d-57f6-43cb-88df-9775427aa361)
+#### Phase 3 - After Strategy pattern
+![dPJHRjem58Rl_HH7lKehzGKYCRMZsrHDk-818cEVW6LZ8ziCyVRpIM9H4rpeRX34t--JVB_3IuZSnyFEiAYYmHQ-UtSC23_-ees1CIwYy_0Q8rg9oFO9LaBjkOtmq7Nj7wvijtGsUcSC-gvx01vW9sRWi5-tv94Rjvamd6C_bOdebTtCzkndCEz3-sfCDsQwLVGyukOqyMdrCY1IO4cC](https://github.com/user-attachments/assets/57431a27-d08d-47ee-846b-c8f127808a4c)
+#### Phase 3 - After Decorator pattern
+![TPFVpjCm3CNl_HJcksedyGAzG8Cn92vu0eIgu3eZKfPCYVdp-BXEMzZNBT8k5l_EyR6p7Qku8Z-l4IH8v04_bFoxCfv_SP8Au4XomVSYd2Pck2aSADnS4dmPn-6B2sayvIGbnyXb75_GLRpIFMXcuyc9Y_bY11FjlEwenOa9Q7Oc2JdL6QlCTMHBrnGBQLUlOH-YSE7flEUz2NOXFfaY](https://github.com/user-attachments/assets/ebf5846b-2870-4bd6-a498-503968d5fccf)
+
+
+
+
 
 ###  Post-Event Engagement  - 3.2.1.1 Event Reviews and Ratings: Review
 #### Phase 2
