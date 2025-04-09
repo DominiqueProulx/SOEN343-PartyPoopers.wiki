@@ -44,6 +44,9 @@ After the factory method was applied
 
 
 ## 3. Networking and Engagement (MAIN FOCUS)
+### Phase 3 Event Catalog singleton
+![image](https://github.com/user-attachments/assets/2c5f21e9-54b5-4549-817a-8335ad0b2497)
+
 ### 3.1.2. Pre-Event Engagement -  Event Chatroom
 #### Phase 2
 ![image](https://github.com/user-attachments/assets/5f1f677d-3b35-4b87-99e1-bbc400c91b1b)
