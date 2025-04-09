@@ -1,5 +1,3 @@
-# Domain Model & Class Diagram
-
 #### Domain model phase 1 
 ![DomainModel_v2](https://github.com/user-attachments/assets/33f4c02b-a88c-4aa9-b445-77ec4ea627f1)
 
